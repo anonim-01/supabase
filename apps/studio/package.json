@@ -52,7 +52,7 @@
     "@tanstack/react-query": "4.35.7",
     "@tanstack/react-query-devtools": "4.35.7",
     "@uidotdev/usehooks": "^2.4.1",
-    "@vercel/flags": "^2.6.0",
+    "@vercel/flags": "^3.1.1",
     "@vitejs/plugin-react": "^4.3.4",
     "@zip.js/zip.js": "^2.7.29",
     "ai": "^3.4.33",
@@ -174,12 +174,12 @@
     "graphql-ws": "5.14.1",
     "msw": "^2.3.0",
     "next-router-mock": "^0.9.13",
-    "postcss": "^8.4.31",
+    "postcss": "^8.5.6",
     "prettier": "3.2.4",
     "tailwindcss": "^3.4.1",
     "tsx": "^4.19.3",
     "typescript": "~5.5.0",
-    "vite": "^6.2.4",
+    "vite": "^6.4.1",
     "vite-tsconfig-paths": "^4.3.2",
     "vitest": "^3.0.5"
   }
